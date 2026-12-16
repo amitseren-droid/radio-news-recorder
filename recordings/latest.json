@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "recorder_version": "2.6",
-  "target_epoch": 1797346800,
-  "bulletin_hour": "2026-12-15T15:00:00+00:00",
-  "capture_started_at": "2026-12-15T14:59:45.000120+00:00",
-  "duration_seconds": 300.487,
+  "target_epoch": 1797408000,
+  "bulletin_hour": "2026-12-16T08:00:00+00:00",
+  "capture_started_at": "2026-12-16T07:59:45.000118+00:00",
+  "duration_seconds": 298.057,
   "raw_duration_seconds": 375.04,
   "intro_detected": true,
-  "sha256": "81c4beb38fbdd3433e4bc15f825cf0e254c53c60ce2fd7a68b05813e1386e675",
-  "run_id": "49560338388",
-  "published_at": "2026-12-15T15:05:12.046704+00:00"
+  "sha256": "49e1b5613a18c3befe4a00156000edc4d71c1341056c3dfa48752712b1d386da",
+  "run_id": "49740345160",
+  "published_at": "2026-12-16T08:05:09.256724+00:00"
 }
